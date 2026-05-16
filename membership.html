@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>入会案内 ｜ 木曜経済研究会</title>
+<meta name="description" content="木曜経済研究会の入会案内、参加費・振込先、お問い合わせフォーム。中小中堅企業のオーナー経営者向け紹介制経済勉強会。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500&family=Noto+Sans+JP:wght@400;500&family=Noto+Serif+JP:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="site-logo">木曜経済研究会<span>THURSDAY ECONOMIC SOCIETY</span></a>
+    <button class="nav-toggle" aria-label="メニュー" onclick="document.querySelector('.site-nav').classList.toggle('is-open')">≡</button>
+    <nav class="site-nav">
+      <ul>
+        <li><a href="index.html">トップ</a></li>
+        <li><a href="about.html">研究会について</a></li>
+        <li><a href="activities.html">活動内容</a></li>
+        <li><a href="news.html">お知らせ</a></li>
+        <li><a href="membership.html" class="is-active">入会案内</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="page-header">
+  <span class="en">JOIN US</span>
+  <h1>入会案内</h1>
+</div>
+
+<section>
+  <div class="container">
+    <div class="section-head">
+      <span class="en">ELIGIBILITY</span>
+      <h2>会員資格</h2>
+    </div>
+
+    <p style="max-width:780px; margin:0 auto 32px;">
+      木曜経済研究会は、中小中堅企業のオーナー経営者を中心とする紹介制の経済勉強会です。
+      会員からのご紹介に基づき、ご見学・ご入会のご相談を承っております。
+      朝の時間帯と朝食を共にする形式を尊重いただける方を歓迎いたします。
+    </p>
+
+    <table class="info-table" style="max-width:780px; margin:0 auto;">
+      <tr><th>対象</th><td>中小中堅企業のオーナー経営者・代表取締役・会長</td></tr>
+      <tr><th>入会形式</th><td>会員からのご紹介を基本といたします</td></tr>
+      <tr><th>ご見学</th><td>ご紹介者経由でのお試し参加が可能です。事務局までご相談ください</td></tr>
+    </table>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="en">FEE & BANK</span>
+      <h2>参加費・お振込について</h2>
+    </div>
+
+    <table class="info-table" style="max-width:780px; margin:0 auto;">
+      <tr><th>現地参加</th><td>8,000円（朝食込）／現金払 または 振込</td></tr>
+      <tr><th>オンライン参加</th><td>6,000円（振込のみ）</td></tr>
+      <tr><th>欠席・録画配信</th><td>6,000円（振込のみ）</td></tr>
+      <tr><th>振込先</th><td>
+        三菱UFJ銀行 麻布支店<br>
+        （普）0066820<br>
+        木曜経済研究会 代表 北畑 隆生
+      </td></tr>
+      <tr><th>領収証</th><td>銀行振込控えをもって領収証の代わりとさせていただきます</td></tr>
+    </table>
+    <p class="form-note" style="text-align:center; margin-top:16px;">
+      ※ 振込期限内にお振込がない場合、招待URL／録画URLが届かないことがございます。
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head">
+      <span class="en">CONTACT</span>
+      <h2>お問い合わせフォーム</h2>
+    </div>
+
+    <p style="text-align:center; max-width:680px; margin:0 auto 32px;">
+      ご見学・ご入会・取材・講演依頼など、下記フォームよりお気軽にお問い合わせください。<br>
+      お電話でのお問い合わせは事務局直通（03-5474-0318）まで。
+    </p>
+
+    <form class="form-grid" onsubmit="event.preventDefault(); alert('お問い合わせを受け付けました（モック表示）');">
+      <div class="form-row">
+        <label for="name">お名前<span class="req">必須</span></label>
+        <input type="text" id="name" name="name" autocomplete="name" required>
+      </div>
+      <div class="form-row">
+        <label for="company">会社名・役職<span class="req">必須</span></label>
+        <input type="text" id="company" name="company" autocomplete="organization" required>
+      </div>
+      <div class="form-row">
+        <label for="email">メールアドレス<span class="req">必須</span></label>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+      </div>
+      <div class="form-row">
+        <label for="tel">お電話番号</label>
+        <input type="tel" id="tel" name="tel" autocomplete="tel" inputmode="numeric">
+      </div>
+      <div class="form-row">
+        <label for="purpose">お問い合わせ種別<span class="req">必須</span></label>
+        <select id="purpose" name="purpose" required>
+          <option value="">— 選択してください —</option>
+          <option value="join">入会・見学のご相談</option>
+          <option value="press">取材のご依頼</option>
+          <option value="speaker">講演候補としてのご相談</option>
+          <option value="other">その他</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <label for="introducer">ご紹介者（会員のお名前）</label>
+        <input type="text" id="introducer" name="introducer" placeholder="任意">
+        <p class="form-note">紹介制のため、会員からのご紹介がある場合はお名前をご記入ください。</p>
+      </div>
+      <div class="form-row">
+        <label for="message">お問い合わせ内容<span class="req">必須</span></label>
+        <textarea id="message" name="message" required></textarea>
+      </div>
+      <div class="cta-center">
+        <button type="submit" class="btn">送信内容を確認する</button>
+      </div>
+      <p class="form-note" style="text-align:center;">
+        本フォームは reCAPTCHA で保護されます。送信後、ご記入のアドレスに自動返信メールをお送りします。
+      </p>
+    </form>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>木曜経済研究会</h4>
+      <p>事務局：一般財団法人 産業人材研修センター<br>〒106-0031 東京都港区西麻布3-2-32<br>TEL 03-5474-0318 ／ FAX 03-5474-0309<br>E-mail k.yamauchi@azb.or.jp</p>
+    </div>
+    <div>
+      <h4>サイトメニュー</h4>
+      <ul>
+        <li><a href="index.html">トップ</a></li>
+        <li><a href="about.html">研究会について</a></li>
+        <li><a href="activities.html">活動内容</a></li>
+        <li><a href="news.html">お知らせ</a></li>
+        <li><a href="membership.html">入会案内</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>ポリシー</h4>
+      <ul><li><a href="#">プライバシーポリシー</a></li><li><a href="#">サイトポリシー</a></li></ul>
+    </div>
+  </div>
+  <p class="copyright">© THURSDAY ECONOMIC SOCIETY</p>
+</footer>
+
+</body>
+</html>
